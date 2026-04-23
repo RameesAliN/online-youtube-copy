@@ -1,0 +1,156 @@
+.headar{
+position: fixed;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+height: 60px;
+background-color: white;
+right: 0;
+left: 0;
+top: 0;
+z-index: 100;
+border-bottom: 1px;
+border-bottom-style: solid;
+border-bottom-color: rgb(240, 218, 218);
+}
+.left-section{
+  display: flex;
+  align-items: center;
+}
+.hamburger-menu{
+  height: 24px;
+  padding-left: 30px;
+  padding-right: 24px;
+  cursor: pointer;
+}
+.youtube-logo{
+  height: 20px;
+  cursor: pointer;
+}
+.middle-section{
+  display: flex;
+  align-items: center;
+  flex: 1;
+  width: 0;
+  justify-content: center;
+  padding-left: 30px;
+}
+.search-box{
+  height: 37px;
+  width: 350px;
+  min-width: 0;
+  border:1px solid rgb(216, 188, 188);
+  padding-left: 16px;
+  font-size: 16px;
+  border-radius: 3px 0px 0px 3px;
+  box-shadow: inset 1px 1px 3px rgba(0,0,0,0.050);
+}
+.search-box:focus{
+  outline: none;
+  border: blue 1px solid;
+}
+.search-button{
+  display: flex;
+  flex-direction: column;
+  height: 40px;
+  width: 64px;
+  border-color: rgb(216, 188, 188);
+  border-style: solid;
+  border-width: 1px;
+  border-left: none;
+  padding-left: -1px;
+  align-items: center;
+  margin-right: 10px;
+  border-radius: 0px 3px 3px 0px;
+  cursor: pointer;
+}
+.search-button .tooltip {
+  background-color: gray;
+  color: white;
+  font-size: 12px;
+  padding: 5px 6px;
+  margin-top: 20px;
+  pointer-events: none;
+  opacity: 0;
+}
+.search-button:hover .tooltip{
+    opacity: 1;
+}
+.search-icon{
+  height: 24px;
+  padding: 5px 12px;
+}
+.voice-search-button{
+  display: flex;
+  flex-direction: column;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50px;
+  border: none;  
+  cursor: pointer;
+  position: relative;
+}
+.voice-search-icon{
+  height: 24px;
+  padding: 8px 4px;
+}
+.voice-search-button .tooltip{
+  white-space: nowrap;
+ position: absolute;
+ bottom: -35px;
+ background-color: gray;
+ color: white;
+ font-size: 12px;
+ padding: 5px 6px;
+ pointer-events: none;
+ opacity: 0;
+}
+.voice-search-button:hover .tooltip{
+  opacity: 1;
+}
+.right-section{
+  display: flex;
+  width: 182px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 24px;
+  padding-left: 29px;
+  flex-shrink: 0;
+}
+.uplode-icon,.youtube-app-icon,.notification-app-icon,.my-channel-icon{
+  height: 28px;
+  cursor: pointer;
+}
+.uplode-container,.youtube-app-container,.notification-app-container{
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: center;
+}
+.uplode-container .tooltip,.youtube-app-container .tooltip,.notification-app-container .tooltip{
+  position: absolute;
+  bottom: -50px;
+  background-color: gray;
+  color: white;
+  font-size: 14px;
+  padding: 5px;
+  opacity: 0;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.uplode-container:hover .tooltip,.youtube-app-container:hover .tooltip,.notification-app-container:hover .tooltip{
+  opacity: 0.9;
+}
+.notification-count{
+  color:white;
+  font-size: 14px;
+  border-radius: 50px;
+  background-color: red;
+  padding: 0px 5px;
+  position: absolute;
+  right: 0;
+  top: 0;
+  cursor: pointer;
+}
